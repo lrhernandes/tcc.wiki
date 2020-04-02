@@ -6,71 +6,90 @@ Data|Versão|Descrição|Autor
 |1.0||
   
 ## 1. Objetivo  
-_O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
-O Documento de Visão documenta as necessidades e funcionalidades do sistema_
+Desenvolver uma aplicação web para intermediar a doação e adoção de animais de estimação. Garante a adoção dos animais através de um um termo de responsabilidade e busca sempre encontrar os animais mais próximos do adotante.
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
-
-
-O problema de|**DESCREVER O PROBLEMA** 
+O problema de| Falta de aplicações completamente gratuitas que centralizam a doação e adoção de animais de estimação
 -------------|-------------------------------------
-afeta|**OS INTERESSADOS AFETADOS PELO PROBLEMA**  
-cujo impacto é|**QUAL É O IMPACTO DO PROBLEMA?** 
-uma boa solução seria|**LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+afeta| Diversos aspectos sociais, como a saúde pública, afetada diretamente pelo crescimento populacional de animais errantes, bem como no bem-estar desses animais e aumento da incidência de abandono.
+cujo impacto é| A disseminação de doenças entre estes, podendo, ainda, estender-se aos humanos, além da expectativa de vida baixíssima desses animais, quando comparada com animais domesticados. 
+uma boa solução seria| O desenvolvimento de uma plataforma digital para intermediar a doação e  adoção de animais e que possua contato interno na ferramenta, opções de filtros baseados na localização do doador e do animal, assim como termos e formulários que garantam uma adoção segura.
 
 
-## 3. Definição das Partes Interessadas  
-
-
-### Cliente  
-
-Nome|Descrição|Responsabilidades
------|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
-
+## 3. Definição das Partes Interessadas 
 ### Time de Desenvolvimento
-
 Nome|Descrição|Responsabilidades
 -----|------|---------
-_Nome do tipo da Parte Interessada_ |_Breve descrição da parte interessada_|_Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._ 
+Desenvolvedor |Desenvolver a aplicação, assim como todas sua documentação|Garantir a pesquisa, documentação, diagramação, prototipagem, desenvolvimento da plataforma e testes de sistema
 
 
-
-## 4. Descrição do Produto  
-<sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
-
-Para| **CONSUMIDOR FINAL**  
+## 4. Descrição do Produto 
+Para| Usuários interessados na doação e adoção de animais de estimação  
 ----|------  
-Que | **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**   
-O   | **NOME DO PRODUTO**   
-É um| **CATEGORIA DO PRODUTO**   
-Que | **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**   
-Ao contrário| **CONCORRENTES NO MERCADO**   
-Nosso produto| **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**   
+Que | Necessitam de uma plataforma centralizada que facilite a busca por um "pet"  
+O   | GetPet
+É um| Aplicativo web dinâmico
+Que | Centraliza o processo de doação e adoção em uma única plataforma, utiliza de mecânicas de geolocalização para filtragem de anúncios, valida o adotante através da data de nascimento e termo de compromisso e permite a criação de anúncios de diversos tipos de animais, como roedores e pássaros. 
+Ao contrário| do Bicho de Rua, Procure1Amigo, Amigo não se Compra, Facebook e MeAoDote
+Nosso produto| Atende a todas as necessidades dos usuários. 
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
-
-### 1. Descrição da necessidade do usuário 1  
- - **Benefício**: Critico/Importante/Interessante  
+### 1. Anúncios de doações
+ - **Benefício**: Critico
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 1.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 1.2  
-       - Atores Envolvidos:  
+    1. Cadastrar anúncios
+       - Atores Envolvidos: usuários  
+    2. Editar anúncios 
+       - Atores Envolvidos: usuários
+    2. Deletar anúncios 
+       - Atores Envolvidos: usuários
 
-### 2. Descrição da necessidade do usuário 2   
- - **Benefício**: Critico/Importante/Interessante  
+### 2. Pesquisar anúncios 
+ - **Benefício**: Critico
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 2.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 2.2  
-       - Atores Envolvidos:  
+    1. Pesquisar anúncios em lista
+       - Atores Envolvidos: usuários ou sistema
+    2. Pesquisar anúncios no mapa
+       - Atores Envolvidos: usuários ou sistema
+
+### 3. Gerenciar usuários
+ - **Benefício**: Critico
+ - **Funcionalidades**:  
+    1. Cadastrar usuários
+       - Atores Envolvidos: usuários
+    2. Editar usuários
+       - Atores Envolvidos: usuários
+    3. Deletar usuários
+       - Atores Envolvidos: usuários
+
+### 4. Gerenciar login
+ - **Benefício**: Critico
+ - **Funcionalidades**:  
+    1. Criar sessão
+       - Atores Envolvidos: usuários
+    2. Deletar sessão
+       - Atores Envolvidos: usuários
+
+### 5. Chat
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+    1. Criar conversa a partir do botão "Adotar"
+       - Atores Envolvidos: usuários
+    2. Deletar conversas
+       - Atores Envolvidos: usuários
+    3. Listar conversas através do menu lateral
+       - Atores Envolvidos: usuários
+    4. Listar conversas através do botão "Adotar"
+       - Atores Envolvidos: usuários
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
-_Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
+A aplicação será desenvolvida com HTML,CSS e JavaScript. Como framework backend será aplicado o Node.js e para o frontend o React.js. O banco de dados SQL da aplicação será o PostgreSQL. Dependências para o desenvolvimento backend:<br/>
+* axios: cliente HTTP para consimir APIs
+* cors: conexão entre aplicações de diferentes domínios
+* express: listagem e mapeamento de rotas
+* nodemon: monitoramento de alterações e atualização do servidor
+* knex ou sequelize: ORM para conexão com o banco de dados
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
