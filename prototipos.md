@@ -2,7 +2,7 @@
 
 ## IV001
 Tela inicial para todos os usuários. Apresenta a ferramenta e as opções de cadastro e login. <br/>
-[Início](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/generic/)
+[Início](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Tela%20inicial.png)
 
 
 ## IV002
