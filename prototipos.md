@@ -1,70 +1,45 @@
 # Protótipos   
 
 ## IV001
-Tela inicial para todos os usuários. Apresenta a ferramenta e as opções de cadastro e login. <br/>
-[Início](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Tela%20inicial.png)
-
+Tela inicial para todos os usuários. Apresenta a ferramenta e as opções de cadastro, login, formulário para pesquisa de animais e listagem de novos casos. <br/>
+[Tela inicial](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Tela%20inicial.png)
 
 ## IV002
 Tela para o preenchimento do formulário de cadastro de um novo usuário. <br/>
-[Cadastro](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/generic/cadastro.html)
+[Cadastro de novos usuários](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Cadastro%20de%20usu%C3%A1rios.png)
 
 ## IV003
-Tela principal do atleta. É possível visualizar os times do atleta, criar novos e ver os eventos que o atleta possui times inscritos, além de acessar os botões para visualizar times e eventos inscritos no sistema. <br/>
-[Atleta](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/atleta/inicial.html)
+Tela que apresenta formulário para login no site. <br/>
+[Login](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Login%20de%20usu%C3%A1rios.png)
 
 ## IV004
-Tela para o preenchimento do formulário de cadastro de novos times.<br/>
-[Cadastrar time](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/atleta/cadTime.html)
+Tela principal do usuário. Apresenta menu lateral para navegação, listagem de casos (com base na localização do usuário cadastrada no sistema) formulário para pesquisa e listagem no mapa. <br/>
+[Tela principal de usuários](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Tela%20principal.png)
 
 ## IV005
-Tela principal de um time do atleta. <br/>
-[Meus times](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/atleta/flamengo.html)
+Tela de cadastro de novos anúncios. Apresenta menu lateral e formulário para cadastro no banco de dados. <br/>
+[Novo anúncio](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Novo%20an%C3%BAncio.png)
 
 ## IV006
-Evento em que o atleta possui algum time inscrito. Nessa tela é possível cancelar a inscrição no evento, visualizar dados do evento e enviar e-mail para o organizador.<br/>
-[Eventos que o time está inscrito](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/atleta/jedsCad.html)
+Tela para edição de anúncios. Apresenta menu lateral e formulário com campos de edição.<br/>
+[Edição de anúncios](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Editar%20an%C3%BAncio.png)
 
 ## IV007
-Tela de visualização dos times cadastrados no sistema.<br/>
-[Times cadastrados no site](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/generic/times.html)
+Tela de um anúncio específico. Apresenta menu lateral, fotos e dados do anúncio, e botão "Adotar" que encaminha para a tela de mensagens<br/>
+[Anúncio](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/An%C3%BAncio.png)
 
 ## IV008
-Tela de visualização dos eventos cadastrados no sistema.<br/>
-[Eventos cadastrados](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/generic/eventos.html)
+Tela de chat. Apresenta menu lateral, mensagens recentes e área de troca de recados. Pode ser acessada através da tentativa de adoção e pelo menu lateral. <br/>
+[Chat](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Chat.png)
 
 ## IV009
-Tela para o preenchimento do formulário de login do usuário no sistema. <br/>
-[Entrar](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/generic/entrar.html)
+Tela que exibe os anúncios do usuário logado e permite a criação de novos anúncios e edição dos existentes. <br/>
+[Meus anúncios](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Meus%20an%C3%BAncios.png)
 
 ## IV010
-Tela principal do organizador. É possível visualizar os eventos do organizador e criar novos, além de acessar os botões para visualizar times e eventos inscritos no sistema. <br/>
-[Organizador](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/organizador/inicial.html)
+Tela de settings. Permite a edição do perfil e leitura dos termos de uso e de adoção. <br/>
+[Configurações](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Edi%C3%A7%C3%A3o%20do%20perfil.png)
 
 ## IV011
-Tela para o preenchimento do formulário de cadastro de novos eventos.<br/>
-[Cadastrar evento](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/organizador/cadEvento.html)
-
-## IV012
-Tela para o preenchimento do formulário de edição de eventos do organizador.<br/>
-[Editar evento](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/organizador/edtEvento.html)
-
-## IV013
-Tela de visualização do regulamento do evento.<br/>
-[Regulamento do evento](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/organizador/reg.html)
-
-## IV014
-Tela do time inscrito em algum evento do organizador. <br/>
-[Gerenciar time](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/organizador/flamengoOrg.html)
-
-## IV015
-Tela para o preenchimento do formulário de inscrição de times em determinado evento.<br/>
-[Inscrever time em evento](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/atleta/inscrever.html)
-
-## IV016
-Evento em que o atleta não possui algum time inscrito. Nessa tela é possível visualizar dados e realizar a inscrição no evento. <br/>
-[Eventos em que o time não está inscrito](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/atleta/jop.html)
-
-## IV017
-Tela principal de um evento do organizador. É possível visualizar dados, editar evento e excluir times do mesmo.<br/>
-[Meus eventos](https://eng-sw.github.io/es1-ds3-2019-engenheiros/prototipos/organizador/jedsCad.html)
+Tela de informações do projeto. É acessada a partir da tela inicial. </br>
+[Sobre](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Sobre.png)
