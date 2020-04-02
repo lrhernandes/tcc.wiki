@@ -41,5 +41,5 @@ Tela de settings. Permite a edição do perfil e leitura dos termos de uso e de 
 [Configurações](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Edi%C3%A7%C3%A3o%20do%20perfil.png)
 
 ## IV011
-Tela de informações do projeto. É acessada a partir da tela inicial. </br>
+Tela de informações do projeto. É acessada a partir da tela inicial. <br/>
 [Sobre](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Sobre.png)
