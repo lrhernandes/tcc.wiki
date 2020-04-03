@@ -39,49 +39,61 @@ Nosso produto| Atende a todas as necessidades dos usuários.
  - **Benefício**: Critico
  - **Funcionalidades**:  
     1. Cadastrar anúncios
-       - Atores Envolvidos: usuários  
+       - Atores Envolvidos: client
     2. Editar anúncios 
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
     2. Deletar anúncios 
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
 
 ### 2. Pesquisar anúncios 
  - **Benefício**: Critico
  - **Funcionalidades**:  
     1. Pesquisar anúncios em lista
-       - Atores Envolvidos: usuários ou sistema
+       - Atores Envolvidos: client ou sistema (na inicialização da tela principal)
     2. Pesquisar anúncios no mapa
-       - Atores Envolvidos: usuários ou sistema
+       - Atores Envolvidos: client ou sistema (na inicialização da tela principal)
 
 ### 3. Gerenciar usuários
  - **Benefício**: Critico
  - **Funcionalidades**:  
     1. Cadastrar usuários
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
     2. Editar usuários
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
     3. Deletar usuários
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
 
 ### 4. Gerenciar login
  - **Benefício**: Critico
  - **Funcionalidades**:  
     1. Criar sessão
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client e admin
     2. Deletar sessão
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client e admin
 
 ### 5. Chat
  - **Benefício**: Importante
  - **Funcionalidades**:  
     1. Criar conversa a partir do botão "Adotar"
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
     2. Deletar conversas
        - Atores Envolvidos: usuários
     3. Listar conversas através do menu lateral
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
     4. Listar conversas através do botão "Adotar"
-       - Atores Envolvidos: usuários
+       - Atores Envolvidos: client
+
+### 6. Gerenciar anúncios
+ - **Benefício**: Importante
+ - **Funcionalidades**:  
+    1. Deletar anúncios problemáticos
+       - Atores Envolvidos: admin
+
+### 7. Gerenciar perfis
+ - **Benefício**: Interessante
+ - **Funcionalidades**:  
+    1. Deletar usuários problemáticos
+       - Atores Envolvidos: admin super
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 A aplicação será desenvolvida com HTML,CSS e JavaScript. Como framework backend será aplicado o Node.js e para o frontend o React.js. O banco de dados SQL da aplicação será o PostgreSQL. Dependências para o desenvolvimento backend:<br/>
