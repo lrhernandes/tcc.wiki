@@ -1,6 +1,6 @@
 # Protótipos   
 
-#CLIENTS
+# CLIENTS
 
 ## IV001
 Tela inicial para todos os usuários. Apresenta a ferramenta e as opções de cadastro, login, formulário para pesquisa de animais e listagem de novos casos. <br/>
@@ -46,7 +46,7 @@ Tela de settings. Permite a edição do perfil e leitura dos termos de uso e de 
 Tela de informações do projeto. É acessada a partir da tela inicial. <br/>
 [Sobre](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Sobre.png)
 
-#ADMIN
+# ADMIN
 
 ##IV012
 Tela de anúncio. A única diferença entre a tela do Client para o Admin é que, ao invés do botão de "Adotar" é exibido um botão para exclusão do anúncio.<br/>
