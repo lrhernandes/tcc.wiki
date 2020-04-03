@@ -3,7 +3,7 @@
  - [Glossário](./glossario)
  - [Diagramas](./diagramas)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
- - OK [Protótipos](./prototipos)
+ - ED [Protótipos](./prototipos)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
