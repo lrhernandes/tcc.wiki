@@ -1,7 +1,7 @@
 # Documentação do Sistema  
  - ED [Documento de Visão](./documento_visao)
  - [Glossário](./glossario)
- - [Diagramas](./diagramas)
+ - OK [Diagramas](./diagramas)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - OK [Protótipos](./prototipos)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
