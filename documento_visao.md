@@ -96,12 +96,13 @@ Nosso produto| Atende a todas as necessidades dos usuários.
        - Atores Envolvidos: admin super
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
-A aplicação será desenvolvida com HTML,CSS e JavaScript. Como framework backend será aplicado o Node.js e para o frontend o React.js. O banco de dados SQL da aplicação será o PostgreSQL. Dependências para o desenvolvimento backend:<br/>
+A aplicação será desenvolvida com HTML,CSS e JavaScript. Como framework backend será aplicado o Node.js e para o frontend o React.js. O banco de dados SQL da aplicação será o MySQL e a API de Geolocalização do Google Maps será utilizada. Dependências para o desenvolvimento backend:<br/>
 * axios: cliente HTTP para consimir APIs
 * cors: conexão entre aplicações de diferentes domínios
 * express: listagem e mapeamento de rotas
 * nodemon: monitoramento de alterações e atualização do servidor
-* knex ou sequelize: ORM para conexão com o banco de dados
+* knex: ORM para conexão com o banco de dados
+* socket.io: Websocket para criação de chat em tempo real
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
