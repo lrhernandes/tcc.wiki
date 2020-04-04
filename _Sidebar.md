@@ -7,7 +7,7 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Gerenciar inscrição no evento](./CDU001---Gerenciar-inscrição-no-evento)
+ - [CdU001 - Nome do caso de uso 001](./CDU001---Gerenciar-inscrição-no-evento)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
