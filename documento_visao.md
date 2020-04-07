@@ -101,7 +101,7 @@ A aplicação será desenvolvida com HTML,CSS e JavaScript. Como framework backe
 * cors: conexão entre aplicações de diferentes domínios
 * express: listagem e mapeamento de rotas
 * nodemon: monitoramento de alterações e atualização do servidor
-* knex: ORM para conexão com o banco de dados
+* sequelize: ORM para conexão com o banco de dados
 * socket.io: Websocket para criação de chat em tempo real
 
 ## 7. Restrições  
