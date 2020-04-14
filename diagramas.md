@@ -6,14 +6,8 @@
 
 ## Diagramas de atividades
 
-### Chat - Cadastrar conversa
-![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Chat%20-%20Cadastrar%20conversa.png?raw=true)
-
-### Chat - Editar conversa
-![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Chat%20-%20Editar%20conversa.png?raw=true)
-
-### Chat - Excluir conversa
-![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Chat%20-%20Excluir%20conversa.png?raw=true)
+### Contato com doador
+![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Contato%20com%20o%20doador.png?raw=true)
 
 ### Determinar adoção
 ![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Determinar%20ado%C3%A7%C3%A3o.png?raw=true)
