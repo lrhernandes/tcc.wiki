@@ -30,7 +30,7 @@
 ### Gerenciar perfil - Excluir
 ![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Gerenciar%20perfil%20-%20Excluir.png?raw=true)
 
-### Gerenciar perfil - Autenticar
+### Autenticar
 ![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Gerenciar%20perfil%20-%20Autenticar.png?raw=true)
 
 ### Localizar anúncios
