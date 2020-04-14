@@ -8,7 +8,7 @@
 ## Fluxo Principal de Eventos:
 P1. O sistema exibe a tela de login [[IV003]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv003)
 <br/>
-P2. O usuário (client ou admin) preenche corretamente os campos de user e password no formulário disponível. [[FE_E1]](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema/_edit#e1-erro-no-preenchimento-de-dados)
+P2. O usuário (client) preenche corretamente os campos de user e password no formulário disponível. [[FE_E1]](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema/_edit#e1-erro-no-preenchimento-de-dados)
 <br/>
 P3. O usuário solicita enviar os dados do formulário para fazer login no sistema.
 <br/>
