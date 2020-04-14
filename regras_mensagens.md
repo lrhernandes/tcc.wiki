@@ -3,7 +3,7 @@
 ## 1. Regras de Negócio
 
 ### RNG001  
-Caso novo time seja inscrito em um evento será exibida a mensagem de confirmação [[MSG001]](https://github.com/eng-sw/es1-ds3-2019-engenheiros/wiki/regras_mensagens#msg001) informando o sucesso na inscrição. 
+Caso o nome de usuário ou senha de um usuário (client ou admin) esteja incorreto, ao logar no sistema, será exibido a mensagem de erro [[MSG001]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/_edit#msg001) informando o erro no login. 
 
 ### RNG002  
 Caso um time solicite o cancelamento de inscrição será exposta a mensagem [[MSG002]](https://github.com/eng-sw/es1-ds3-2019-engenheiros/wiki/regras_mensagens#msg002) solicitando a confirmação deste cancelamento a fim de não gerar possíveis conflitos. 
@@ -13,8 +13,8 @@ Caso um time solicite o cancelamento de inscrição será exposta a mensagem [[M
 ## 2. Mensagens do Sistema   
 
 ### MSG001:
-**Tipo:** Informação  <br/>
-Exibir mensagem: "O foi inscrito em no evento com sucesso!". [[RNG001]](#RNG001)
+**Tipo:** Erro  <br/>
+Exibir mensagem: "Nome de usuário ou senha incorretos. Por favor tente outra vez.". [[RNG001]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/_edit#rng001)
 <br/>
 
 ### MSG002:  
