@@ -6,13 +6,13 @@ Data|Versão|Descrição|Autor
 ||1.0|||
 
 ## Usabilidade  
-<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>  
-* RNF001. O sistema deverá funcionar de forma responsiva.
-* RNF002. Sua interface deverá ser simples e intuitiva, de forma a facilitar as atividades do usuário e demandar do menor tempo possível de aprendizado.
-* RNF003. O sistema utilizará no máximo 4 ações do usuário para concluir alguma atividade e suas telas padronizadas seguindo fluxo lógico.
-* RNF004. As cores do site fluirão entre branco, cinza e preto. Terá imagens fixadas em alguns trechos e a fonte principal usada será Lato 18px.
-* RNF005. O sistema de organização de torneios amadores será construído para rodar em ambiente web.
-* RNF006. Plataforma disponível em português. 
+<sub> _Defina aqui os requisitos de qualidade como a facilidade de uso, facilidade de aprendizagem, padrões de usabilidade e localização._ </sub>
+* RNX. O sistema de intermediação de doação e adoção de animais de estimação deverá ser desenvolvido para ambiente web.
+* RNX. A plataforma deverá ser disponibilizada em Português Brasileiro.
+* RNX. Um usuário deverá ter acesso aos anúncios mais próximos dele ao logar-se no sistema.
+* RNX. Um adotante deverá poder entrar em contato com um doador em não mais do que 2 cliques (ignorando os cliques de filtragem de anúncios, pois esses dependem de quantos campos o adotante deseja filtrar).
+* RNX. As mensagens do sistema devem ser escritas de forma clara, sucinta e não causar surpresa visual ao usuário.
+
 
 ## Confiabilidade
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
