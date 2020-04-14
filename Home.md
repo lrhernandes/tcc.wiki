@@ -8,6 +8,7 @@
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Nome do caso de uso 001](./CDU001---Gerenciar-inscrição-no-evento)
+ - [CDU001 - Autenticar no sistema](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema)
 
 ### Teste de Software
  - **[Plano de Teste](./plano-testes)**
