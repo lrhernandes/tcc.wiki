@@ -1,4 +1,5 @@
 # Protótipos   
+Protótipos de tela para a construção da interface web da aplicação GetPet. Desenvolvido com [Figma](https://www.figma.com/).
 
 # CLIENTS
 
