@@ -11,9 +11,9 @@ Desenvolver uma aplicação web para intermediar a doação e adoção de animai
 ## 2. Descrição do Problema  
 O problema de| Falta de aplicações completamente gratuitas que centralizam a doação e adoção de animais de estimação
 -------------|-------------------------------------
-afeta| Diversos aspectos sociais, como a saúde pública, afetada diretamente pelo crescimento populacional de animais errantes, bem como no bem-estar desses animais e aumento da incidência de abandono.
+afeta| Diversos aspectos sociais, como a saúde pública, afetada diretamente pelo crescimento populacional de animais errantes, bem como no bem-estar desses animais e no aumento da incidência de abandono.
 cujo impacto é| A disseminação de doenças entre estes, podendo, ainda, estender-se aos humanos, além da expectativa de vida baixíssima desses animais, quando comparada com animais domesticados. 
-uma boa solução seria| O desenvolvimento de uma plataforma digital para intermediar a doação e  adoção de animais e que possua contato interno na ferramenta, opções de filtros baseados na localização do doador e do animal, assim como termos e formulários que garantam uma adoção segura.
+uma boa solução seria| O desenvolvimento de uma plataforma digital para intermediar a doação e  adoção de animais e que possua chamada interna de contato, opções de filtros baseados na localização do doador e do animal, assim como termos e formulários que garantam uma adoção segura.
 
 
 ## 3. Definição das Partes Interessadas 
@@ -26,12 +26,12 @@ Desenvolvedor |Desenvolver a aplicação, assim como todas sua documentação|Ga
 ## 4. Descrição do Produto 
 Para| Usuários interessados na doação e adoção de animais de estimação  
 ----|------  
-Que | Necessitam de uma plataforma centralizada que facilite a busca por um "pet"  
+Que | Necessitam de uma plataforma web que facilite a busca por um "pet", com base em suas preferências  
 O   | GetPet
 É um| Aplicativo web dinâmico
-Que | Centraliza o processo de doação e adoção em uma única plataforma, utiliza de mecânicas de geolocalização para filtragem de anúncios, valida o adotante através da data de nascimento e termo de compromisso e permite a criação de anúncios de diversos tipos de animais, como roedores e pássaros. 
+Que | Intermedia o processo de doação e adoção de animais de estimação utilizando mecânicas de geolocalização para filtragem de anúncios, valida o adotante através da data de nascimento, possui termo de compromisso e permite a criação de anúncios de diversos tipos de animais, como roedores e pássaros. 
 Ao contrário| do Bicho de Rua, Procure1Amigo, Amigo não se Compra, Facebook e MeAoDote
-Nosso produto| Atende a todas as necessidades dos usuários. 
+Nosso produto| Atende a todas as necessidades dos usuários mantendo um bom desempenho. 
 
 
 ## 5. Necessidades e Funcionalidades do Produto  
@@ -71,17 +71,10 @@ Nosso produto| Atende a todas as necessidades dos usuários.
     2. Deletar sessão
        - Atores Envolvidos: client e admin
 
-### 5. Chat
+### 5. Contato
  - **Benefício**: Importante
  - **Funcionalidades**:  
-    1. Criar conversa a partir do botão "Adotar"
-       - Atores Envolvidos: client
-    2. Deletar conversas
-       - Atores Envolvidos: usuários
-    3. Listar conversas através do menu lateral
-       - Atores Envolvidos: client
-    4. Listar conversas através do botão "Adotar"
-       - Atores Envolvidos: client
+    1. Direcionar para conversa no WhatsApp a partir do botão na tela do anúncio.
 
 ### 6. Gerenciar anúncios
  - **Benefício**: Importante
@@ -102,7 +95,7 @@ A aplicação será desenvolvida com HTML,CSS e JavaScript. Como framework backe
 * express: listagem e mapeamento de rotas
 * nodemon: monitoramento de alterações e atualização do servidor
 * sequelize: ORM para conexão com o banco de dados
-* socket.io: Websocket para criação de chat em tempo real
+* Material Design Icons: ícones para frontend
 
 ## 7. Restrições  
 _Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
