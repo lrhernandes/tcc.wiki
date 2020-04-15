@@ -58,7 +58,7 @@ E1. 1. Caso o usuário insira dados não válidos nos campos de cadastro o siste
 
 ### E2. O client nega as alterações (para edição e deleção do cadastro)
 E2. 1. O sistema descarta as alterações propostas no formulário de edição de clients. <br/>
-E2. 2. O sistema informa mensagem de descarte das alterações [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg008).
+E2. 2. O sistema informa mensagem de descarte das alterações [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg008).<br/>
 E2. 3. O caso de uso se encerra com a exibição da tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).
 
 
