@@ -18,5 +18,5 @@ A1. 2. O fluxo alternativo retorna ao fluxo principal em P3.<br/>
   
 ### A2. Enviar mensagem por e-mail
 A2. 1. O sistema retorna nova guia do navegador com conversa por e-mail entre doador e adotante [[RGN007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/#rg007).<br/>
-A2. 2. O fluxo alternativo retorna ao fluxo principal em P3.<br/>
+A2. 2. O fluxo alternativo retorna ao fluxo principal em P1. 3.<br/>
 
