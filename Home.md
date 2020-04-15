@@ -5,7 +5,6 @@
  - [Protótipos](./prototipos)
 
 ### Especificação de Casos de Uso  
- - [Modelo](https://github.com/lrhernandes/tcc/wiki/CDU00X--Modelo)
  - [CDU001 - Autenticar no sistema - Client](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema)
  - [CDU002 - Gerenciar perfil](https://github.com/lrhernandes/tcc/wiki/CDU002---Gerenciar-perfil)
  - [CDU003 - Contatar doador](https://github.com/lrhernandes/tcc/wiki/CDU003---Contatar-doador)
