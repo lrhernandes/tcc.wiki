@@ -6,7 +6,29 @@
 Caso o nome de usuário ou senha de um usuário (client ou admin) esteja incorreto, ao logar no sistema, será exibido a mensagem de erro [[MSG001]](#msg001) informando o erro no login. 
 
 ### RNG002  
-Caso um time solicite o cancelamento de inscrição será exposta a mensagem [[MSG002]](https://github.com/eng-sw/es1-ds3-2019-engenheiros/wiki/regras_mensagens#msg002) solicitando a confirmação deste cancelamento a fim de não gerar possíveis conflitos. 
+Caso algum campo obrigatório do cadastro de clients não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro.
+
+### RGN003
+Caso o e-mail inserido no formulário de cadastro de clients não seja válido o sistema exibe a mensagem de erro [[MSG003]](#msg003) informando o erro no cadastro. Para um e-mail ser considerado válido o endereço de e-mail deve seguir as seguintes definições:
+* Não possuir espaços;
+* Possuir o @;
+* Possuir algum caracter após o @;
+* Possuir algum caracter antes do @;
+* Possuir pelo menos um ponto após o caracter depois do @;
+* Possuir algum caracter após o ponto.
+
+### RG004
+Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não conter exatamente 11 dígitos numéricos o sistema exibirá a mensagem [[MSG004]](#msg004) informando o erro no cadastro.
+
+### RG004
+Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não conter exatamente 11 dígitos numéricos o sistema exibirá a mensagem [[MSG004]](#msg004) informando o erro no cadastro.
+nome, sobrenome, e-mail, senha, data de nascimento, número de WhatsApp, CEP e RG.
+
+### RG005
+Caso o RG inserido no formuláiro de cadastro de clients não contenha exatamente 8 dígitos numéricos o sistema exibirá a mensagem [[MSG005]](#msg005) informando o erro no cadastro.
+
+
+
 
 ***
 
@@ -17,18 +39,25 @@ Caso um time solicite o cancelamento de inscrição será exposta a mensagem [[M
 Exibir mensagem: "Nome de usuário ou senha incorretos. Por favor tente outra vez.". [[RNG001]](#rng001)
 <br/>
 
-### MSG002:  
-**Tipo:** Confirmação  <br/>
-Exibir mensagem: "Tem certeza que deseja cancelar a inscrição no evento?". [[RNG002]](#RNG002) 
+### MSG002:
+**Tipo:** Erro  <br/>
+Exibir mensagem: "Os campos marcados com * devem ser preenchidos.". [[RNG002]](#rng002)
 <br/>
 
 ### MSG003:
-**Tipo:** Informação  <br/>
-Exibir mensagem: "Inscrição de cancelada com sucesso!". [[RNG003]](#RNG003)
+**Tipo:** Erro  <br/>
+Exibir mensagem: "Insira um e-mail válido para cadastrar-se.". [[RNG003]](#rng003)
 <br/>
 
 ### MSG004:
-**Tipo:** Erro <br/>
-Exibir mensagem: "Não foi possível realizar a inscrição no evento, pois é necessário selecionar um time. Caso não possua nenhum time inscrito, realize o cadastro do seu primeiro time no botão "Cadastrar novo time" na visão geral.". [[RNG004]](#RNG004)
+**Tipo:** Erro  <br/>
+Exibir mensagem: "Insira um número de WhatsApp válido para cadastrar-se. Somente 11 dígitos numéricos nesse campo.". [[RNG004]](#rng004)
 <br/>
 
+### MSG005:
+**Tipo:** Erro  <br/>
+Exibir mensagem: "Insira um número de WhatsApp válido para cadastrar-se. Somente 11 dígitos numéricos nesse campo.". [[RNG004]](#rng004)
+<br/>
+
+==========================================================================================================
+Mensagens: Confirmação, informação, erro
