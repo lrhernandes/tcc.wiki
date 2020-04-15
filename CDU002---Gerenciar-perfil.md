@@ -14,7 +14,7 @@ P3. O usuário solicita enviar os dados do formulário para fazer cadastro no si
 <br/>
 P4. O sistema valida os dados de cadastro do usuário e o cadastra no banco de dados como um client.
 <br/>
-P8. O caso de uso se encerra com a exibição da tela inicial do client. [IV004](https://github.com/lrhernandes/tcc/wiki/prototipos#iv004)
+P8. O caso de uso se encerra com a exibição da tela inicial do client. [[IV004]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv004)
 <br/>
 
 ## Fluxos Alternativos:    
