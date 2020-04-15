@@ -1,4 +1,4 @@
-# Documentação do Sistema  
+## Documentação do Sistema  
  - [Documento de Visão](./documento_visao)
  - [Diagramas](./diagramas)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
