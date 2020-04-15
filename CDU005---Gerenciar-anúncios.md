@@ -51,6 +51,7 @@ E1. 1. Caso o usuário insira dados não válidos nos campos de cadastro o siste
 * Relacionada ao não preenchimento de um campo obrigatório
 [[RGN009]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#rgn009)
 [[MSG002]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg002).<br/>
+
 E1. 2. O fluxo de exceção encerra retornando para a o fluxo pai (fluxo principal ou alternativos).
 
 ### E2. O client nega as alterações (para edição e deleção do cadastro)
