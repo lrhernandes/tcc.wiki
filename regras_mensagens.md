@@ -29,7 +29,7 @@ Caso a senha inserida no formulário de cadastro de clients não seja válida o 
 
 ### RG007
 Caso seja solicitado entrar em contato com o doador, a partir da tela de um anúncio, o adotante será redirecionado à uma conversa (por WhatsApp ou e-mail, conforme for solicitado) que tenha a seguinte mensagem prévia para ser enviada ao doador: 
-> Olá! Tenho interesse no seu anúncio "Nome do anúncio", publicado no site GetPet. Aguardo retorno!
+> Olá! Tenho interesse no seu anúncio "Nome do anúncio", publicado no site GetPet. Podemos conversar?
 
 [[CDU003 - Contatar doador]](https://github.com/lrhernandes/tcc/wiki/CDU003---Contatar-doador)
 ***
@@ -80,7 +80,3 @@ Exibir mensagem: "Alterações salvas com sucesso!".
 **Tipo:** Informação  <br/>
 Exibir mensagem: "Alterações descartadas!".
 <br/>
-
-
-==========================================================================================================
-Mensagens: Confirmação, informação, erro
