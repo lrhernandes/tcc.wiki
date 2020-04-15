@@ -20,7 +20,7 @@ Tela principal do usuário. Apresenta menu lateral para navegação, listagem de
 ![Tela principal de usuários](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Tela%20principal.png)
 
 ## IV005
-Tela de cadastro de novos anúncios. Apresenta menu lateral e formulário para cadastro de anúncios no banco de dados. Campos: nome, tipo, descrição, temperamento, saúde, adoção conjunta ou separada, CEP da localização dos animais, idade, sexo do(s) bichinho(s) e campo para inserção de fotos. <br/><br/>
+Tela de cadastro de novos anúncios. Apresenta menu lateral e formulário para cadastro de anúncios no banco de dados. Campos: nome, descrição, tipo, sexo, idade, saúde, temperamento, adoção conjunta, cidade, rua, uf, número da casa onde está(ão) o(s) bichinho(s) e campo para inserção de fotos. <br/><br/>
 ![Novo anúncio](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Novo%20an%C3%BAncio.png)
 
 ## IV006
