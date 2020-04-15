@@ -30,12 +30,12 @@ A1. 7. O sistema registra as alterações no banco de dados [[MSG007]](https://g
 A1. 8. O caso de uso se encerra com a exibição da tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).
 
 ### A2. Excluir perfil
-A1. 1. O sistema exibe a tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).<br/>
-A1. 3. O client solicita deletar o perfil (desativar o cadastro).<br/>
-A1. 5. O sistema exibe mensagem de confirmação das alterações [[MSG006]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg006).<br/>
-A1. 6. O client confirma as alterações [[FE02]](#E2-o-client-nega-as-alterações).<br/>
-A1. 7. O sistema registra as alterações no banco de dados e desativa o perfil do client [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
-A1. 8. O caso de uso se encerra com a exibição da tela inicial dos usuários não autenticados [[IV01]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv001).
+A2. 1. O sistema exibe a tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).<br/>
+A2. 2. O client solicita deletar o perfil (desativar o cadastro).<br/>
+A2. 3. O sistema exibe mensagem de confirmação das alterações [[MSG006]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg006).<br/>
+A2. 4. O client confirma as alterações [[FE02]](#E2-o-client-nega-as-alterações).<br/>
+A2. 5. O sistema registra as alterações no banco de dados e desativa o perfil do client [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
+A2. 6. O caso de uso se encerra com a exibição da tela inicial dos usuários não autenticados [[IV01]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv001).
 
 ## Fluxos de Exceção:  
 ### E1. Erro no preenchimento de dados
