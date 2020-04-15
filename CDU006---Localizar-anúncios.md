@@ -1,1 +1,17 @@
-s
+## CdU005 - Localizar Anúncios
+<p>
+
+**Resumo:** Localizar anúncios com base na localização e filtros<br/>
+**Tipo:** Concreto <br/>
+**Atores:** Client
+
+## Fluxo Principal de Eventos:
+### FP. Localizar anúncios
+P1. O sistema exibe a tela principal do client
+[[IV004]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv004).<br/>
+P2. O usuário preenche os campos que tem interesse em filtrar no formulário de pesquisa
+[[RGN010]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/#rgn010).<br/>
+P3. O usuário solicita enviar os dados do formulário para fazer pesquisa de anúncios no sistema.<br/>
+P5. O caso de uso se encerra com o retorno da lista de anúncios com base nos filtros estipulados {Especifica em [[CDU007 - Localizar anúncios - Localizar no mapa]](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)}.<br/>
+
+
