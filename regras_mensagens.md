@@ -17,21 +17,23 @@ Caso o e-mail inserido no formulário de cadastro de clients não seja válido o
 * Possuir pelo menos um ponto após o caracter depois do @;
 * Possuir algum caracter após o ponto.
 
-### RG004
+### RGN004
 Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não conter exatamente 11 dígitos numéricos o sistema exibirá a mensagem [[MSG004]](#msg004) informando o erro no cadastro.
 
-### RG005
+### RGN005
 Caso o RG inserido no formuláiro de cadastro de clients não contenha exatamente 9 dígitos numéricos o sistema exibirá a mensagem [[MSG005]](#msg005) informando o erro no cadastro.
 
-### RG006
+### RGN006
 Caso a senha inserida no formulário de cadastro de clients não seja válida o sistema exibirá a mensagem [[MSG006]](#msg006) informando o erro no cadastro. Para uma senha ser válida ela deve seguir as seguintes definições:
 * Ter no mínimo 6 e no máximo 15 caracteres.
 
-### RG007
+### RGN007
 Caso seja solicitado entrar em contato com o doador, a partir da tela de um anúncio, o adotante será redirecionado à uma conversa (por WhatsApp ou e-mail, conforme for solicitado) que tenha a seguinte mensagem prévia para ser enviada ao doador: 
 > Olá! Tenho interesse no seu anúncio "Nome do anúncio", publicado no site GetPet. Podemos conversar?
 
 [[CDU003 - Contatar doador]](https://github.com/lrhernandes/tcc/wiki/CDU003---Contatar-doador)
+
+### RGN008
 ***
 
 ## 2. Mensagens do Sistema   
