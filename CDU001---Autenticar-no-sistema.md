@@ -6,16 +6,16 @@
 **Atores:** Client
 
 ## Fluxo Principal de Eventos:
-### FP. Autenticar
-P1. O sistema exibe a tela de login [[IV003]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv003)
+### P1. Autenticar
+P1. 1. O sistema exibe a tela de login [[IV003]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv003)
 <br/>
-P2. O usuário (client) preenche corretamente os campos de user e password no formulário disponível. [[FE01]](#e1-erro-no-preenchimento-de-dados)
+P1. 2. O usuário (client) preenche corretamente os campos de user e password no formulário disponível. [[FE01]](#e1-erro-no-preenchimento-de-dados)
 <br/>
-P3. O usuário solicita enviar os dados do formulário para fazer login no sistema.
+P1. 3. O usuário solicita enviar os dados do formulário para fazer login no sistema.
 <br/>
-P4. O sistema valida os dados de login e altera o estado do login do usuário para identificar o usuário como logado.
+P1. 4. O sistema valida os dados de login e altera o estado do login do usuário para identificar o usuário como logado.
 <br/>
-P8. O caso de uso se encerra com a exibição da tela inicial do client. [[IV004]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv004)
+P1. 5. O caso de uso se encerra com a exibição da tela inicial do client. [[IV004]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv004)
 <br/> 
 
 
