@@ -6,6 +6,7 @@
 **Atores:** Client
 
 ## Fluxo Principal de Eventos:
+### P1. Cadastrar perfil
 P1. O sistema exibe a tela de cadastro de usuários. [[IV002]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv002)
 <br/>
 P2. O usuário preenche todos os campos de cadastro corretamente. [[FE01]](#e1-erro-no-preenchimento-de-dados)
@@ -18,7 +19,23 @@ P8. O caso de uso se encerra com a exibição da tela inicial do client. [[IV004
 <br/>
 
 ## Fluxos Alternativos:    
-### A1. 
+### A1. Editar perfil
+A1. 1. O sistema exibe a tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).<br/>
+A1. 2. O client preenche corretamente os dados que deseja alterar no formulário de edição [[FE01]](#e1-erro-no-preenchimento-de-dados).<br/>
+A1. 3. O client solicita enviar o formulário para fazer alterações no cadastro.<br/>
+A1. 4. O sistema valida os campos inseridos no formulário. <br/>
+A1. 5. O sistema exibe mensagem de confirmação das alterações [[MSG006]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg006).<br/>
+A1. 6. O client confirma as alterações [[FE02]](#E2-o-client-nega-as-alterações).<br/>
+A1. 7. O sistema registra as alterações no banco de dados [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
+A1. 8. O caso de uso se encerra com a exibição da tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).
+
+### A2. Excluir perfil
+A1. 1. O sistema exibe a tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).<br/>
+A1. 3. O client solicita deletar o perfil (desativar o cadastro).<br/>
+A1. 5. O sistema exibe mensagem de confirmação das alterações [[MSG006]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg006).<br/>
+A1. 6. O client confirma as alterações [[FE02]](#E2-o-client-nega-as-alterações).<br/>
+A1. 7. O sistema registra as alterações no banco de dados e desativa o perfil do client [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
+A1. 8. O caso de uso se encerra com a exibição da tela inicial dos usuários não autenticados [[IV01]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv001).
 
 ## Fluxos de Exceção:  
 ### E1. Erro no preenchimento de dados
@@ -38,5 +55,10 @@ E1. 1. Caso o usuário insira dados não válidos nos campos de cadastro o siste
 * Relacionada à validade da senha informada
 [[RGN006]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#rng006)
 [[MSG006]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg006).<br/> 
+
+### E2. O client nega as alterações
+E2. 1. O sistema descarta as alterações propostas no formulário de edição de clients. <br/>
+E2. 2. O sistema informa mensagem de descarte das alterações [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg008).
+E2. 3. O caso de uso se encerra com a exibição da tela de edição dos dados do client [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).
 
 
