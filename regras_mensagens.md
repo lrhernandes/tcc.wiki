@@ -61,5 +61,21 @@ Exibir mensagem: "Insira um número de RG válido para cadastrar-se. Somente 9 d
 Exibir mensagem: "Insira uma senha válida que tenha de 6 a 15 caracteres.". [[RNG006]](#rng006)
 <br/>
 
+### MSG006:
+**Tipo:** Confirmação  <br/>
+Exibir mensagem: "Confirmar alteração do registro? [Sim] [Cancelar]".
+<br/>
+
+### MSG007:
+**Tipo:** Informação  <br/>
+Exibir mensagem: "Alterações salvas com sucesso!".
+<br/>
+
+### MSG008:
+**Tipo:** Informação  <br/>
+Exibir mensagem: "Alterações descartadas!".
+<br/>
+
+
 ==========================================================================================================
 Mensagens: Confirmação, informação, erro
