@@ -1,12 +1,11 @@
-## Documentação do Sistema  
- - ED [Documento de Visão](./documento_visao)
- - [Glossário](./glossario)
- - OK [Diagramas](./diagramas)
- - ED [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
- - OK [Protótipos](./prototipos)
- - [Requisitos Não Funcionais](./ReqNaoFuncionais)
+# Documentação do Sistema  
+ - [Documento de Visão](./documento_visao)
+ - [Diagramas](./diagramas)
+ - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
+ - [Protótipos](./prototipos)
 
 ### Especificação de Casos de Uso  
+ - [Modelo](https://github.com/lrhernandes/tcc/wiki/CDU00X--Modelo)
  - [CDU001 - Autenticar no sistema - Client](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema)
  - [CDU002 - Gerenciar perfil](https://github.com/lrhernandes/tcc/wiki/CDU002---Gerenciar-perfil)
  - [CDU003 - Contatar doador](https://github.com/lrhernandes/tcc/wiki/CDU003---Contatar-doador)
@@ -17,7 +16,3 @@
  - [CDU008 - Autenticar no sistema - Admin](https://github.com/lrhernandes/tcc/wiki/CDU008---Autenticar-no-sistema---Admin)
  - [CDU009 - Gerenciar clients](https://github.com/lrhernandes/tcc/wiki/CDU009---Gerenciar-clients)
  - [CDU010 - Moderar anúncios](https://github.com/lrhernandes/tcc/wiki/CDU010---Moderar-an%C3%BAncios)
-
-### Teste de Software
- - **[Plano de Teste](./plano-testes)**
- - [CdT001 – Gerenciar Monografia](./CdT001-NOME-FUNCIONALIDADE)
