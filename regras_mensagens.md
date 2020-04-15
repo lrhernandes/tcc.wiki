@@ -22,13 +22,13 @@ Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não c
 
 ### RG004
 Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não conter exatamente 11 dígitos numéricos o sistema exibirá a mensagem [[MSG004]](#msg004) informando o erro no cadastro.
-nome, sobrenome, e-mail, senha, data de nascimento, número de WhatsApp, CEP e RG.
 
 ### RG005
-Caso o RG inserido no formuláiro de cadastro de clients não contenha exatamente 8 dígitos numéricos o sistema exibirá a mensagem [[MSG005]](#msg005) informando o erro no cadastro.
+Caso o RG inserido no formuláiro de cadastro de clients não contenha exatamente 9 dígitos numéricos o sistema exibirá a mensagem [[MSG005]](#msg005) informando o erro no cadastro.
 
-
-
+### RG006
+Caso a senha inserida no formulário de cadastro de clients não seja válida o sistema exibirá a mensagem [[MSG006]](#msg006) informando o erro no cadastro. Para uma senha ser válida ela deve seguir as seguintes definições:
+* Ter no mínimo 6 e no máximo 15 caracteres.
 
 ***
 
@@ -56,7 +56,12 @@ Exibir mensagem: "Insira um número de WhatsApp válido para cadastrar-se. Somen
 
 ### MSG005:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Insira um número de WhatsApp válido para cadastrar-se. Somente 11 dígitos numéricos nesse campo.". [[RNG004]](#rng004)
+Exibir mensagem: "Insira um número de RG válido para cadastrar-se. Somente 9 dígitos numéricos nesse campo.". [[RNG005]](#rng005)
+<br/>
+
+### MSG006:
+**Tipo:** Erro  <br/>
+Exibir mensagem: "Insira uma senha válida que tenha de 6 a 15 caracteres.". [[RNG006]](#rng006)
 <br/>
 
 ==========================================================================================================
