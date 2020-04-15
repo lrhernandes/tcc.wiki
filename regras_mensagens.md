@@ -6,7 +6,7 @@
 Caso o nome de usuário ou senha de um usuário (client ou admin) esteja incorreto, ao logar no sistema, será exibido a mensagem de erro [[MSG001]](#msg001) informando o erro no login. 
 
 ### RGN002  
-Caso algum campo obrigatório do cadastro de clients não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro.
+Caso algum campo obrigatório do cadastro de clients não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro. Os campos do cadastro de clients são: nome de usuário*, nome*, sobrenome*, RG*, email*, senha*, UF*, cidade*, rua*, número da casa*, número de WhatsApp* e data de nascimento*.
 
 ### RGN003
 Caso o e-mail inserido no formulário de cadastro de clients não seja válido o sistema exibe a mensagem de erro [[MSG003]](#msg003) informando o erro no cadastro. Para um e-mail ser considerado válido o endereço de e-mail deve seguir as seguintes definições:
