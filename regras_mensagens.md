@@ -34,6 +34,13 @@ Caso seja solicitado entrar em contato com o doador, a partir da tela de um anú
 [[CDU003 - Contatar doador]](https://github.com/lrhernandes/tcc/wiki/CDU003---Contatar-doador)
 
 ### RGN008
+A adoção de animais é registrada em uma tabela no banco de dados que relaciona o anúncio, o doador e o adotante. Após a adoção o anúncio não está mais disponível para adoção, edição ou visualização, mas ele não é excluído da base de dados por um prazo de 90 dias. Após esse prazo o anúncio é deletado das bases, mas o registro da adoção não, mantendo a reação de doador e adotante. O registro da adoção contém:
+* identificador próprio
+* identificador do doador
+* identificador do adotante
+* identificador do anúncio
+* data do registro de adoção
+ 
 ***
 
 ## 2. Mensagens do Sistema   
