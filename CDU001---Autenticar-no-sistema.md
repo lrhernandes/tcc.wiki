@@ -6,6 +6,7 @@
 **Atores:** Client
 
 ## Fluxo Principal de Eventos:
+### P1. Autenticar
 P1. O sistema exibe a tela de login [[IV003]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv003)
 <br/>
 P2. O usuário (client) preenche corretamente os campos de user e password no formulário disponível. [[FE01]](#e1-erro-no-preenchimento-de-dados)
