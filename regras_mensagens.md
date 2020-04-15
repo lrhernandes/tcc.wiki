@@ -43,6 +43,9 @@ A adoção de animais é registrada em uma tabela no banco de dados que relacion
 
 ### RGN009 
 Caso algum campo obrigatório do cadastro de anúncios não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro. Os campos do cadastro de anúncios são: nome*, descrição*, tipo*, sexo*, idade*, saúde*, temperamento, adoção conjunta*, cidade*, rua*, uf*, número da casa* e fotos dos bichinhos.
+
+### RGN010
+Caso algum campo obrigatório do cadastro de anúncios não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro. Os campos do cadastro de anúncios são: nome*, descrição*, tipo*, sexo*, idade*, saúde*, temperamento, adoção conjunta*, cidade*, rua*, uf*, número da casa* e fotos dos bichinhos.
  
 ***
 
