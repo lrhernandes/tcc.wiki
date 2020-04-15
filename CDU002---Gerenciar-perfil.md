@@ -6,14 +6,14 @@
 **Atores:** Client
 
 ## Fluxo Principal de Eventos:
-### FP. Cadastrar perfil
-P1. O sistema exibe a tela de cadastro de usuários
+### P1. Cadastrar perfil
+P1. 1. O sistema exibe a tela de cadastro de usuários
 [[IV002]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv002).<br/>
-P2. O usuário preenche todos os campos de cadastro corretamente
+P1. 2. O usuário preenche todos os campos de cadastro corretamente
 [[FE01]](#e1-erro-no-preenchimento-de-dados).<br/>
-P3. O usuário solicita enviar os dados do formulário para fazer cadastro no sistema.<br/>
-P4. O sistema valida os dados de cadastro do usuário e o cadastra no banco de dados como um client.<br/>
-P5. O caso de uso se encerra com a exibição da tela inicial do client
+P1. 3. O usuário solicita enviar os dados do formulário para fazer cadastro no sistema.<br/>
+P1. 4. O sistema valida os dados de cadastro do usuário e o cadastra no banco de dados como um client.<br/>
+P1. 5. O caso de uso se encerra com a exibição da tela inicial do client
 [[IV004]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv004).<br/>
 
 ## Fluxos Alternativos:    
