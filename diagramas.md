@@ -41,7 +41,7 @@
 ### Localizar anúncios
 ![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/Localizar%20an%C3%BAncios.png?raw=true)
 
-##Admin
+## Admin
 ### Gerenciar anúncios - Excluir
 ![](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Diagramas/Atividades/ADM%20Gerenciar%20an%C3%BAncios%20-%20Excluir.png?raw=true)
 
