@@ -20,9 +20,6 @@ Caso o e-mail inserido no formulário de cadastro de clients não seja válido o
 ### RG004
 Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não conter exatamente 11 dígitos numéricos o sistema exibirá a mensagem [[MSG004]](#msg004) informando o erro no cadastro.
 
-### RG004
-Caso o número de WhatsApp inserido no formuláiro de cadastro de clients não conter exatamente 11 dígitos numéricos o sistema exibirá a mensagem [[MSG004]](#msg004) informando o erro no cadastro.
-
 ### RG005
 Caso o RG inserido no formuláiro de cadastro de clients não contenha exatamente 9 dígitos numéricos o sistema exibirá a mensagem [[MSG005]](#msg005) informando o erro no cadastro.
 
