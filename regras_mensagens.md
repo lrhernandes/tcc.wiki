@@ -27,6 +27,11 @@ Caso o RG inserido no formuláiro de cadastro de clients não contenha exatament
 Caso a senha inserida no formulário de cadastro de clients não seja válida o sistema exibirá a mensagem [[MSG006]](#msg006) informando o erro no cadastro. Para uma senha ser válida ela deve seguir as seguintes definições:
 * Ter no mínimo 6 e no máximo 15 caracteres.
 
+### RG007
+Caso seja solicitado entrar em contato com o doador, a partir da tela de um anúncio, o adotante será redirecionado à uma conversa (por WhatsApp ou e-mail, conforme for solicitado) que tenha a seguinte mensagem prévia para ser enviada ao doador: 
+> Olá! Tenho interesse no seu anúncio "Nome do anúncio", publicado no site GetPet. Aguardo retorno!
+
+[[CDU003 - Contatar doador]](https://github.com/lrhernandes/tcc/wiki/CDU003---Contatar-doador)
 ***
 
 ## 2. Mensagens do Sistema   
