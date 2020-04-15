@@ -17,7 +17,7 @@
  - [CDU007 - Localizar anúncios - Localizar no mapa](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)
  - [CDU008 - Autenticar no sistema - Admin](https://github.com/lrhernandes/tcc/wiki/CDU008---Autenticar-no-sistema---Admin)
  - [CDU009 - Gerenciar clients](https://github.com/lrhernandes/tcc/wiki/CDU009---Gerenciar-clients)
- - [CDU0010 - Moderar anúncios](https://github.com/lrhernandes/tcc/wiki/CDU010---Moderar-an%C3%BAncios)
+ - [CDU010 - Moderar anúncios](https://github.com/lrhernandes/tcc/wiki/CDU010---Moderar-an%C3%BAncios)
 
 
 ### Teste de Software
