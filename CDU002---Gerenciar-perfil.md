@@ -22,7 +22,7 @@ P8. O caso de uso se encerra com a exibição da tela inicial do client. [IV004]
 
 ## Fluxos de Exceção:  
 ### E1. Erro no preenchimento de dados
-E1. 1. O sistema informa mensagem de erro no preenchimento de dados. [[MSG004]](https://github.com/eng-sw/es1-ds3-2019-engenheiros/wiki/regras_mensagens#msg004)<br/>
+E1. 1. Caso o usuário insira dados não válidos nos campos de cadastro o sistema informa mensagem de erro no preenchimento de dados. [[MSG004]](https://github.com/eng-sw/es1-ds3-2019-engenheiros/wiki/regras_mensagens#msg004)<br/>
 </p>
 
 
