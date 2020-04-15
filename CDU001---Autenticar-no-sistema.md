@@ -19,14 +19,9 @@ P8. O caso de uso se encerra com a exibição da tela inicial do client. [[IV004
 
 
 ## Fluxos de Exceção:  
-
-<a name="e1"/>
-
 ### E1. Erro no preenchimento de dados
 E1. 1. O sistema informa mensagem de erro no preenchimento de dados.
-[[RNG001]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/#rng001)
+[[RGN001]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/#rng001)
 [[MSG001]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg001)
-<br/>
-</p>
 
 
