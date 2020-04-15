@@ -7,27 +7,27 @@
 
 ## Fluxo Principal de Eventos:
 ### P1. Determinar adoção
-P1. O sistema exibe a tela de edição de anúncios 
+P1. 1. O sistema exibe a tela de edição de anúncios 
 [[IV006]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv006).
 <br/>
-P2. O client solicita determinar a adoção do anúncio 
+P1. 2. O client solicita determinar a adoção do anúncio 
 [[RGN008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#rgn008).
 <br/>
-P3. O sistema retorna campo para pesquisa de adotante por nome de usuário.
+P1. 3. O sistema retorna campo para pesquisa de adotante por nome de usuário.
 <br/>
-P4. O client seleciona adotante e solicita salvar alterações
+P1. 4. O client seleciona adotante e solicita salvar alterações
 [[FE01]](#fluxos-de-exceção).
 <br/>
-P5. O sistema exibe mensagem de confirmação
+P1. 5. O sistema exibe mensagem de confirmação
 [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007). 
 <br/>
-P6. O client confirma adoção 
+P1. 6. O client confirma adoção 
 [[FE01]](#fluxos-de-exceção).
 <br/>
-P7. O sistema desabilita o anúncio registra as alterações no banco de dados 
+P1. 7. O sistema desabilita o anúncio registra as alterações no banco de dados 
 [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg008). 
 <br/>
-P8. O caso de uso se encerra com a exibição da tela de anúncios do client 
+P1. 8. O caso de uso se encerra com a exibição da tela de anúncios do client 
 [[IV008]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv008).
 
 ## Fluxos de Exceção:  
