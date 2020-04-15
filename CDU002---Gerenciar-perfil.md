@@ -38,7 +38,7 @@ A2. 1. O sistema exibe a tela de edição dos dados do client
 [[IV009]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv009).<br/>
 A2. 2. O client solicita deletar o perfil (desativar o cadastro).<br/>
 A2. 3. O sistema exibe mensagem de confirmação das alterações
-[[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg006).<br/>
+[[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
 A2. 4. O client confirma as alterações [[FE02]](#E2-o-client-nega-as-alterações).<br/>
 A2. 5. O sistema registra as alterações no banco de dados e desativa o perfil do client
 [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg008).<br/>
