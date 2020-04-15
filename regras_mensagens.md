@@ -40,32 +40,32 @@ Caso seja solicitado entrar em contato com o doador, a partir da tela de um anú
 
 ### MSG001:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Nome de usuário ou senha incorretos. Por favor tente outra vez.". [[RNG001]](#rng001)
+Exibir mensagem: "Nome de usuário ou senha incorretos. Por favor tente outra vez.". [[RGN001]](#rgn001)
 <br/>
 
 ### MSG002:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Os campos marcados com * devem ser preenchidos.". [[RNG002]](#rng002)
+Exibir mensagem: "Os campos marcados com * devem ser preenchidos.". [[RGN002]](#rgn002)
 <br/>
 
 ### MSG003:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Insira um e-mail válido para cadastrar-se.". [[RNG003]](#rng003)
+Exibir mensagem: "Insira um e-mail válido para cadastrar-se.". [[RGN003]](#rgn003)
 <br/>
 
 ### MSG004:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Insira um número de WhatsApp válido para cadastrar-se. Somente 11 dígitos numéricos nesse campo.". [[RNG004]](#rng004)
+Exibir mensagem: "Insira um número de WhatsApp válido para cadastrar-se. Somente 11 dígitos numéricos nesse campo.". [[RGN004]](#rgn004)
 <br/>
 
 ### MSG005:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Insira um número de RG válido para cadastrar-se. Somente 9 dígitos numéricos nesse campo.". [[RNG005]](#rng005)
+Exibir mensagem: "Insira um número de RG válido para cadastrar-se. Somente 9 dígitos numéricos nesse campo.". [[RGN005]](#rgn005)
 <br/>
 
 ### MSG006:
 **Tipo:** Erro  <br/>
-Exibir mensagem: "Insira uma senha válida que tenha de 6 a 15 caracteres.". [[RNG006]](#rng006)
+Exibir mensagem: "Insira uma senha válida que tenha de 6 a 15 caracteres.". [[RGN006]](#rgn006)
 <br/>
 
 ### MSG007:
