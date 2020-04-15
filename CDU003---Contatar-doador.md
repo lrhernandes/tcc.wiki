@@ -7,9 +7,9 @@
 
 ## Fluxo Principal de Eventos:
 ### P1. Enviar mensagem para doador
-P1. Sistema exibe tela de descrição de anúncio [[IV007]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv007).<br/>
-P2. O client solicita enviar mensagem por WhatsApp [[FA01]](#a1-enviar-mensagem-por-whatsapp) ou E-mail [[FA02]](#a1-enviar-mensagem-por-e-mail).<br/>
-P3. O caso de uso se encerra na mesma tela de descrição do anúncio com o redirecionamento para contato externo em novas abas do nagevador.<br/>
+P1. 1. Sistema exibe tela de descrição de anúncio [[IV007]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv007).<br/>
+P1. 2. O client solicita enviar mensagem por WhatsApp [[FA01]](#a1-enviar-mensagem-por-whatsapp) ou E-mail [[FA02]](#a1-enviar-mensagem-por-e-mail).<br/>
+P1. 3. O caso de uso se encerra na mesma tela de descrição do anúncio com o redirecionamento para contato externo em novas abas do nagevador.<br/>
 
 ## Fluxos Alternativos:  
 ### A1. Enviar mensagem por WhatsApp
