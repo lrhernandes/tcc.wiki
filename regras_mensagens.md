@@ -2,10 +2,10 @@
 
 ## 1. Regras de Negócio
 
-### RNG001  
+### RGN001  
 Caso o nome de usuário ou senha de um usuário (client ou admin) esteja incorreto, ao logar no sistema, será exibido a mensagem de erro [[MSG001]](#msg001) informando o erro no login. 
 
-### RNG002  
+### RGN002  
 Caso algum campo obrigatório do cadastro de clients não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro.
 
 ### RGN003
