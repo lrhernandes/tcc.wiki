@@ -27,7 +27,7 @@ A1. 4. O sistema valida os campos inseridos no formulário. <br/>
 A1. 5. O sistema exibe mensagem de confirmação das alterações
 [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
 A1. 6. O client confirma as alterações
-[[FE02]](#E2-o-client-nega-as-alterações).<br/>
+[[FE02]](#e2-o-client-nega-as-alterações-para-edição-e-deleção-do-cadastro).<br/>
 A1. 7. O sistema registra as alterações no banco de dados
 [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
 A1. 8. O caso de uso se encerra com a exibição da tela de edição dos dados do client
