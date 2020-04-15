@@ -12,6 +12,6 @@ P1. O sistema exibe a tela principal do client
 P2. O usuário preenche os campos que tem interesse em filtrar no formulário de pesquisa
 [[RGN010]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/#rgn010).<br/>
 P3. O usuário solicita enviar os dados do formulário para fazer pesquisa de anúncios no sistema.<br/>
-P5. O caso de uso se encerra com o retorno da lista de anúncios com base nos filtros estipulados {Especifica em [[CDU007 - Localizar anúncios - Localizar no mapa]](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)}.<br/>
+P5. O caso de uso se encerra com o retorno da listagem de anúncios com base nos filtros estipulados. Em lista e {no mapa} (Especifica em [[CDU007 - Localizar anúncios - Localizar no mapa]](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)).<br/>
 
 
