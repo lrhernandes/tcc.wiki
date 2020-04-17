@@ -2,7 +2,7 @@
  - [Documento de Visão](./documento_visao)
  - [Diagramas](./diagramas)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
- - [Protótipos](./prototipos)
+ - [Protótipos de tela](./prototipos)
 
 ### Especificação de Casos de Uso
 #### Anon
