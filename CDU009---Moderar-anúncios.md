@@ -1,4 +1,4 @@
-## CdU005 - Moderar Anúncios
+## CdU009 - Moderar Anúncios
 <p>
 
 **Resumo:** Moderar anúncios<br/>
