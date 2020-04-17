@@ -1,3 +1,4 @@
+[HOME](https://github.com/lrhernandes/tcc/wiki)
 ## Documentação do Sistema  
  - [Documento de Visão](./documento_visao)
  - [Diagramas](./diagramas)
