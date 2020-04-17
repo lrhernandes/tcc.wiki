@@ -92,15 +92,15 @@ Exibir mensagem: "Insira uma senha válida que tenha de 6 a 15 caracteres.". [[R
 
 ### MSG007:
 **Tipo:** Confirmação  <br/>
-Exibir mensagem: "Confirmar alteração do registro? [Sim] [Cancelar]". [[RGN011]](#rgn011)
+Exibir mensagem: "Confirmar alteração do registro? [Sim] [Cancelar]" [[RGN011]](#rgn011).
 <br/>
 
 ### MSG008:
 **Tipo:** Informação  <br/>
-Exibir mensagem: "Alterações salvas com sucesso!".
+Exibir mensagem: "Alterações salvas com sucesso!" [[RGN013]](#rgn013).
 <br/>
 
 ### MSG009:
 **Tipo:** Informação  <br/>
-Exibir mensagem: "Alterações descartadas!".
+Exibir mensagem: "Alterações descartadas!" [[RGN012]](#rgn012).
 <br/>
