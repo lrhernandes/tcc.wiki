@@ -15,5 +15,5 @@
  - [CDU005 - Gerenciar anúncios](https://github.com/lrhernandes/tcc/wiki/CDU005---Gerenciar-an%C3%BAncios)
  - [CDU007 - Localizar anúncios - Localizar no mapa](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)
 #### Admin
- - [CDU008 - Moderar clients](https://github.com/lrhernandes/tcc/wiki/CDU009---Gerenciar-clients)
+ - [CDU008 - Moderar clients](https://github.com/lrhernandes/tcc/wiki/CDU009---Moderar-clients)
  - [CDU009 - Moderar anúncios](https://github.com/lrhernandes/tcc/wiki/CDU010---Moderar-an%C3%BAncios)
