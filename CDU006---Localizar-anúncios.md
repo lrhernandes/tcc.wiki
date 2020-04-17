@@ -3,7 +3,7 @@
 
 **Resumo:** Localizar anúncios com base na localização e filtros<br/>
 **Tipo:** Concreto <br/>
-**Atores:** Client
+**Atores:** Client ou Anon
 
 ## Fluxo Principal de Eventos:
 ### P1. Localizar anúncios
@@ -14,7 +14,7 @@ P1. 2. O usuário preenche os campos que tem interesse em filtrar no formulário
 P1. 3. O usuário solicita enviar os dados do formulário para fazer pesquisa de anúncios no sistema
 [[FE01]](#e1-usuário-cancela-envio).<br/>
 P1. 5. {Sistema retorna lista} O caso de uso se encerra com a listagem de anúncios com base nos filtros estipulados (Especifica em 
-[[CDU007 - Localizar anúncios - Localizar no mapa]](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)).
+[[CDU007 - Localizar anúncios - Localizar no mapa]](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa) para usuários autenticados como client).
 
 ## Fluxos de Exceção:  
 ### E1. Usuário cancela envio
