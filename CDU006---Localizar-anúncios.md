@@ -13,8 +13,7 @@ P1. 2. O usuário preenche os campos que tem interesse em filtrar no formulário
 [[RGN010]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens/#rgn010).<br/>
 P1. 3. O usuário solicita enviar os dados do formulário para fazer pesquisa de anúncios no sistema
 [[FE01]](#e1-usuário-cancela-envio).<br/>
-P1. 5. Retorna a listagem de anúncios com base nos filtros estipulados. <br/>
-P1. 6. {Sistema retorna lista} O caso de uso se encerra com anúncios em lista e no mapa (Especifica em 
+P1. 5. {Sistema retorna lista} O caso de uso se encerra com a listagem de anúncios com base nos filtros estipulados (Especifica em 
 [[CDU007 - Localizar anúncios - Localizar no mapa]](https://github.com/lrhernandes/tcc/wiki/CDU007---Localizar-an%C3%BAncios---Localizar-no-mapa)).
 
 ## Fluxos de Exceção:  
