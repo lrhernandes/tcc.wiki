@@ -1,7 +1,7 @@
 ## CdU005 - Moderar Anúncios
 <p>
 
-**Resumo:** Gerenciar anúncios<br/>
+**Resumo:** Moderar anúncios<br/>
 **Tipo:** Concreto <br/>
 **Atores:** Admin
 
