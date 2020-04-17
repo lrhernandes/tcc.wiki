@@ -18,5 +18,5 @@ P1. 5. {Sistema retorna lista} O caso de uso se encerra com a listagem de anúnc
 
 ## Fluxos de Exceção:  
 ### E1. Usuário cancela envio
-E1. 1. O usuário não envia o formulário de pesquisa
+E1. 1. O usuário não envia o formulário de pesquisa. <br/>
 E2. 2. O fluxo alternativo se encerra descartando os dados do formulário e retornando ao fluxo principal em P1.1.
