@@ -9,7 +9,7 @@
 ### P1. Autenticar
 P1. 1. O sistema exibe a tela de login [[IV003]](https://github.com/lrhernandes/tcc/wiki/prototipos#iv003)
 <br/>
-P1. 2. O usuário (client) preenche corretamente os campos de user e password no formulário disponível. [[FE01]](#e1-erro-no-preenchimento-de-dados)
+P1. 2. O usuário preenche corretamente os campos de user e password no formulário disponível. [[FE01]](#e1-erro-no-preenchimento-de-dados)
 <br/>
 P1. 3. O usuário solicita enviar os dados do formulário para fazer login no sistema.
 <br/>
