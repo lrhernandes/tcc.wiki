@@ -6,7 +6,7 @@
 
 ### Especificação de Casos de Uso
 #### Anon
- - [CDU001 - Autenticar no sistema - Client](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema)
+ - [CDU001 - Autenticar no sistema](https://github.com/lrhernandes/tcc/wiki/CDU001---Autenticar-no-sistema)
  - [CDU006 - Localizar anúncios](https://github.com/lrhernandes/tcc/wiki/CDU006---Localizar-an%C3%BAncios)
 #### Client
  - [CDU002 - Gerenciar perfil](https://github.com/lrhernandes/tcc/wiki/CDU002---Gerenciar-perfil)
