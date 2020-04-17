@@ -46,6 +46,9 @@ Caso algum campo obrigatório do cadastro de anúncios não esteja preenchido no
 
 ### RGN010
 Caso algum campo obrigatório do cadastro de anúncios não esteja preenchido no envio do formulário o sistema exibe a mensagem de erro [[MSG002]](#msg002) informando o erro no cadastro. Os campos do cadastro de anúncios são: nome*, descrição*, tipo*, sexo*, idade*, saúde*, temperamento, adoção conjunta*, cidade*, rua*, uf*, número da casa* e fotos dos bichinhos.
+
+### RGN011
+Sempre que o usuário tenta realizar alguma alteração em algum cadastro a mensagem [[MSG007]](#msg007) é exibida
  
 ***
 
@@ -83,7 +86,7 @@ Exibir mensagem: "Insira uma senha válida que tenha de 6 a 15 caracteres.". [[R
 
 ### MSG007:
 **Tipo:** Confirmação  <br/>
-Exibir mensagem: "Confirmar alteração do registro? [Sim] [Cancelar]".
+Exibir mensagem: "Confirmar alteração do registro? [Sim] [Cancelar]". [[RGN011]](#rgn011)
 <br/>
 
 ### MSG008:
