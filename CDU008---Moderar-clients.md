@@ -14,7 +14,8 @@ P1. 3. O sistema retorna lista de clients. <br/>
 P1. 4. O admin solicita deletar client pelo ícone de lixeira disponível em cada anúncio. <br/>
 P1. 5. O sistema exibe mensagem de confirmação
 [[MSG007]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg007).<br/>
-P1. 6. O admin confirma a solicitação[[FE01]](#e1-o-admin-nega-as-alterações).<br/>
+P1. 6. O admin confirma a solicitação
+[[FE01]](#e1-o-admin-nega-as-alterações).<br/>
 P1. 7. O sistema exibe mensagem de informação
 [[MSG008]](https://github.com/lrhernandes/tcc/wiki/regras_mensagens#msg008). <br/>
 P1. 8. O caso de uso se encerra com a atualização da lista de clients. 
