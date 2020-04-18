@@ -1,19 +1,11 @@
 # Protótipos   
 Protótipos de tela para a construção da interface web da aplicação GetPet. Desenvolvido com [Figma](https://www.figma.com/).
 
-# CLIENTS
+# ANON
 
 ## IV001
 Tela inicial para todos da aplicação. Apresenta a ferramenta e as opções de cadastro, login, sobre, formulário para pesquisa de animais e listagem de novos casos. <br/><br/>
 ![Tela inicial](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Tela%20inicial.png)
-
-## IV002
-Tela para o preenchimento do formulário de cadastro de um novo usuário. Campos: nome, sobrenome, e-mail, senha, data de nascimento, número de WhatsApp, CEP e RG.<br/><br/>
-![Cadastro de novos usuários](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Cadastro%20de%20usu%C3%A1rios.png)
-
-## IV003
-Tela que apresenta formulário para login no site através do usuário e senha. <br/><br/>
-![Login](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Login%20de%20usu%C3%A1rios.png)
 
 ## IV004
 Tela principal do usuário. Apresenta menu lateral para navegação, listagem de casos (com base na localização do usuário) formulário para pesquisa e listagem no mapa.<br/><br/>
@@ -22,6 +14,21 @@ Tela principal do usuário. Apresenta menu lateral para navegação, listagem de
 ## IV005
 Tela de cadastro de novos anúncios. Apresenta menu lateral e formulário para cadastro de anúncios no banco de dados. Campos: nome, descrição, tipo, sexo, idade, saúde, temperamento, adoção conjunta, cidade, rua, uf, número da casa onde está(ão) o(s) bichinho(s) e campo para inserção de fotos. <br/><br/>
 ![Novo anúncio](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Novo%20an%C3%BAncio.png)
+
+## IV010
+Tela de informações do projeto. É acessada a partir da tela inicial. <br/><br/>
+![Sobre](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Sobre.png)
+
+
+# CLIENTS
+
+## IV002
+Tela para o preenchimento do formulário de cadastro de um novo usuário. Campos: nome, sobrenome, e-mail, senha, data de nascimento, número de WhatsApp, CEP e RG.<br/><br/>
+![Cadastro de novos usuários](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Cadastro%20de%20usu%C3%A1rios.png)
+
+## IV003
+Tela que apresenta formulário para login no site através do usuário e senha. <br/><br/>
+![Login](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Login%20de%20usu%C3%A1rios.png)
 
 ## IV006
 Tela para edição de anúncios. Apresenta menu lateral e formulário com campos para edição de anúncio.<br/><br/>
@@ -38,10 +45,6 @@ Tela que exibe os anúncios do usuário logado e permite a criação de novos an
 ## IV009
 Tela de settings. Permite a edição do perfil e leitura dos termos de uso e de adoção de um usuário. <br/><br/>
 ![Settings do client](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Edi%C3%A7%C3%A3o%20do%20perfil.png)
-
-## IV010
-Tela de informações do projeto. É acessada a partir da tela inicial. <br/><br/>
-![Sobre](https://github.com/lrhernandes/tcc/blob/master/Documenta%C3%A7%C3%A3o/Prot%C3%B3tipos%20de%20tela/Sobre.png)
 
 # ADMIN
 
